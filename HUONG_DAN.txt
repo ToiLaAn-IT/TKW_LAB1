@@ -1,0 +1,36 @@
+MOC MAC CERAMIC - WEBSITE THUONG MAI DIEN TU DO GOM THU CONG
+
+Cach chay:
+1. Giai nen file ZIP.
+2. Mo index.html bang Chrome hoac Edge (hoac dung Live Server trong VS Code).
+3. Trang co san: index.html, shop-grid.html, shop-details.html, shoping-cart.html, checkout.html, blog.html, blog-details.html, contact.html.
+
+Cau truc thu muc:
+- HTML: cac trang website, dat tai thu muc goc.
+- Images: logo, hinh minh hoa san pham, danh muc, bai viet (SVG tu thiet ke).
+- Styles: style.css.
+- Scripts: main.js, xu ly gio hang va cac tuong tac demo.
+- Sounds, Videos: thu muc de bo sung tai nguyen.
+
+Chuc nang front-end:
+- Dieu huong giua cac trang.
+- Xem danh muc, loc san pham, tim kiem san pham.
+- Xem chi tiet san pham.
+- Them/xoa/sua so luong gio hang (luu tam bang localStorage).
+- Form dat hang va lien he mo phong.
+- Bai viet va trang chi tiet bai viet.
+
+Luu y: Website la ban demo front-end, chua co backend, tai khoan, co so du lieu hay thanh toan that. Ten thu muc nop bai can doi theo MSSV1_MSSV2_LAB1 neu giang vien yeu cau.
+
+
+HINH ANH THAM KHAO:
+Trang Câu chuyện gốm sử dụng ảnh tham khảo trực tuyến từ các trang Vig Ceramics, Harbor City Art và Goodhood/Wingnut & Co. Các ảnh cần kết nối Internet để hiển thị. Website chỉ dùng cho mục đích học tập; nếu triển khai thực tế, hãy xin phép/chọn ảnh có giấy phép phù hợp.
+
+
+HINH ANH SAN PHAM: Anh gốm trong danh sách sản phẩm đang được nhúng từ các trang ảnh bên ngoài để minh họa. Cần kết nối Internet để hiển thị. Khi sử dụng thực tế, nên thay bằng ảnh sản phẩm do nhóm tự chụp hoặc có quyền sử dụng.
+
+
+CAP NHAT MOI:
+- Bam bieu tuong trai tim tren anh san pham de them/bot yeu thich. Danh sach duoc luu tren trinh duyet va xem tai favorites.html.
+- Trang Cau chuyen gom co them cac bai viet ve hanh trinh tao hinh, sac men va am tra.
+- Da chinh sua mot so tieu de, phan dau trang va sua duong dan anh nen trang chu.
